@@ -19,7 +19,7 @@ dependencies = [
   "arch==8.0.0",
   "pmdarima==2.1.1",
   "torch==2.14.1",
-  "pyarrow==26.0.0",
+  "pyarrow==26.0.1",
   "yfinance==1.7.0",
   "requests==2.34.2",
   "matplotlib==3.11.2",
